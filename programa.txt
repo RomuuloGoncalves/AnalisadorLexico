@@ -1,0 +1,15 @@
+DEFINICOES :
+varINTidade := 0
+var	1FLTpeso := 0
+varFLTaltura := 0
+FIM ;
+INICIO:
+LEIA ( varINTidade )
+LEIA ( varFLTpeso 
+Leia ( varFLTaltura )
+varINTresultado := varFLTpeso /  ( varFLTaltura ^ 2 (  
+IF ( varINTresultado  >> 20 && varINTresultado << 25 ) :
+	PRINT ( " PESO_OK ") ;
+ ELSE :
+	PRINT ( " PESO_NAO_OK " ) ;
+FIM ;
